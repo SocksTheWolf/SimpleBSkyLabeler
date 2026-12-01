@@ -18,7 +18,7 @@
     "@atcute/lexicons": "^2.1.0",
     "@types/node": "^25.9.9",
     "typescript": "^6.0.3",
-    "wrangler": "^4.160.0"
+    "wrangler": "^4.169.1"
   },
   "dependencies": {
     "@atcute/cbor": "^2.3.6",
@@ -36,6 +36,9 @@
     },
     "typescript-eslint": {
       "minimatch": "^11.0.1"
+    },
+    "eslint": {
+      "cross-spawn": "^7.1.2"
     }
   }
 }
