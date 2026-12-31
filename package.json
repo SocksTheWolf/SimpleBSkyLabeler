@@ -21,7 +21,7 @@
     "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "@atcute/cbor": "^2.3.8",
+    "@atcute/cbor": "^2.3.9",
     "@atcute/client": "^5.1.2",
     "just-has": "^2.3.0",
     "just-template": "^2.2.0",
